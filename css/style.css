@@ -1,18 +1,52 @@
+*{
+    border: 0rem;
+    padding: 0rem;
+}
+
 :root{
     --Assigned-color: rgba(40, 110, 170, 1);
     --A-blue: #2430AB;
     --A-green: #29AB7A;
     --Black: rgba(0, 0, 0);
-    --Nav-color: rgb(12, 12, 12);
+    --Nav-color: rgb(30, 30, 30);
     --White: rgba(255, 255, 255);
+    --Gray: rgb(65, 65, 65);
 }
 
 body{
-    background: var(--Assigned-color);
+    background: var(--Black);
     margin: 0;
 }
 
-#wrapper1{
+/*Wrappers*/
+
+#wrapper-products{
+    display: grid;
+    height: 200vh;
+    width: 100%;
+    margin-top: 7rem;
+    border: 0rem;
+    grid-template-columns: auto 70vw auto;
+    grid-template-rows: 3rem 1fr 1fr 1fr 5rem;
+    grid-template-areas: 
+    'el a1 er'
+    'el sp1 er'
+    'el sp2 er'
+    'el sp3 er'
+    'el a2 er'
+}
+
+#wrapper-about{
+    display: grid;
+    height: 200vh;
+    width: 100%;
+    margin-top: 7rem;
+    border: 0rem;
+    grid-template-areas: 
+    ''
+}
+
+#wrapper-index{
     display: grid;
     height: 200vh;
     width: 100%;
@@ -24,29 +58,55 @@ body{
     's1 s1 s1'
     'el cg er'
     'el mn er'
-    'el ft er'
+    'ft ft ft'
 }
+
+/*NAVBAR*/
+
 .navbar{
     width: 100%;
-    background: var(--Nav-color);
-    background: linear-gradient(var(--Nav-color)70%,rgba(0, 0, 0, 0));
     height: 10rem;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
     position:fixed;
     transition: .4s;
     top:0;
     z-index: 1030;
 }
 
+header nav{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    background: var(--Nav-color);
+    height: 7rem;
+    align-items: center;
+}
+
+header div{
+    background: linear-gradient(var(--Nav-color),rgba(0, 0, 0, 0));
+    height: 3rem;
+    width: 100%;
+    display: block;
+}
+
+header nav a{
+    color: var(--White);
+    background: var(--Gray);
+    padding: 1.25rem;
+    border-radius: 0.75rem;
+    border: 0.15rem, solid, var(--Assigned-color);
+    text-decoration: none;
+    box-shadow: 0rem 0rem 0.5rem 0.10rem black;
+}
+/*NAVBAR*/
 
 
+/*GRID AREA*/
+
+/*Index grid area*/
 
 #section_first{
     grid-area: s1;
-    background: var(--Black);
+    background: var(--Assigned-color);
 }
 
 #categories{
@@ -54,12 +114,49 @@ body{
     background: var(--White);
 }
 
-#wrapper1 main{
+#wrapper-index main{
     grid-area: mn;
-    background: var(--Black);
+    background: var(--Assigned-color);
 }
 
-#wrapper1 footer{
+#wrapper-index footer{
     grid-area: ft;
     background: var(--White);
 }   
+
+/*Index grid area*/
+
+
+/*products grid area*/
+
+#wrapper-products .air-1{
+    grid-area: a1;
+    background: var(--A-green);
+}
+
+#wrapper-products section:nth-of-type(1){
+    grid-area: sp1;
+    background: var(--White);
+}
+
+#wrapper-products section:nth-of-type(2){
+    grid-area: sp2;
+    background: var(--Assigned-color);
+}
+
+#wrapper-products section:nth-of-type(3){
+    grid-area: sp3;
+    background: var(--White);
+}
+
+#wrapper-products .air-2{
+    grid-area: a2;
+    background: var(--A-green);
+}
+
+/*products grid area*/
+
+/*about grid area*/
+/*about grid area*/
+
+/*GRID AREA*/
