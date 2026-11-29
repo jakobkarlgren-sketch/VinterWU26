@@ -42,8 +42,14 @@ body{
     width: 100%;
     margin-top: 7rem;
     border: 0rem;
+    grid-template-columns: auto 70vw auto;
+    grid-template-rows: 3rem 1fr 1fr 1fr 5rem;
     grid-template-areas: 
-    ''
+    'el a1 er'
+    'el sa1 er'
+    'el sa2 er'
+    'el sa3 er'
+    'el a2 er'
 }
 
 #wrapper-index{
@@ -60,6 +66,9 @@ body{
     'el mn er'
     'ft ft ft'
 }
+
+/*Wrappers*/
+
 
 /*NAVBAR*/
 
@@ -157,6 +166,50 @@ header nav a{
 /*products grid area*/
 
 /*about grid area*/
+
+#wrapper-about .air-1{
+    grid-area: a1;
+    background: var(--A-green);
+}
+
+#wrapper-about .air-2{
+    grid-area: a2;
+    background: var(--A-green);
+}
+
+#wrapper-about section:nth-of-type(1){
+    grid-area: sa1;
+    background: var(--White);
+}
+
+#wrapper-about section:nth-of-type(2){
+    grid-area: sa2;
+    background: var(--Assigned-color);
+}
+
+#wrapper-about section:nth-of-type(3){
+    grid-area: sa3;
+    background: var(--White);
+}
+
 /*about grid area*/
 
 /*GRID AREA*/
+
+
+#categories{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.card{
+
+    background: aqua;
+    margin: 10px;
+}
+
+.card .img{
+    height: 100px;
+    background: #2430AB;
+}
