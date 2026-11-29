@@ -54,11 +54,11 @@ body{
 
 #wrapper-index{
     display: grid;
-    height: 200vh;
+    height: 220vh;
     width: 100%;
     margin-top: 7rem;
     grid-template-columns: 1fr 70vw 1fr;
-    grid-template-rows: 50vh 40vh 100vh 10vh;
+    grid-template-rows: 50vh 60vh 100vh 10vh;
     border: 0rem;
     grid-template-areas: 
     's1 s1 s1'
@@ -204,12 +204,44 @@ header nav a{
 }
 
 .card{
-
-    background: aqua;
     margin: 10px;
+    width:20rem;
+    height: 25rem;
 }
 
 .card .img{
-    height: 100px;
+    height: 70%;
     background: #2430AB;
+}
+
+.card .text{
+    background: aqua;
+    height: 30%;
+    padding: 10px;
+}
+
+.card .extra-text{
+    color: rgba(0, 0, 0, 0);
+}
+
+.card:hover .extra-text{
+    color: rgba(0, 0, 0, 1);
+    transition: 0.3s ease;
+}
+
+
+.card h3{
+    margin: 0;
+}
+
+.card:hover .img{
+    height: 30%;
+    background: #2430AB;
+    transition: 0.6s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.card:hover .text{
+    background: aqua;
+    height: 70%;
+    transition: 0.6s cubic-bezier(0.075, 0.82, 0.165, 1);
 }
