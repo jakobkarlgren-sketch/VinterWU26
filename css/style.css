@@ -54,11 +54,10 @@ body{
 
 #wrapper-index{
     display: grid;
-    height: 220vh;
     width: 100%;
     margin-top: 7rem;
     grid-template-columns: 1fr 70vw 1fr;
-    grid-template-rows: 50vh 60vh 100vh 10vh;
+    grid-template-rows: 70vh auto 100vh 10vh;
     border: 0rem;
     grid-template-areas: 
     's1 s1 s1'
@@ -106,6 +105,12 @@ header nav a{
     text-decoration: none;
     box-shadow: 0rem 0rem 0.5rem 0.10rem black;
 }
+
+header nav a:hover{
+    filter: brightness(0.9);
+    transform: scale(1.03);
+    transition: 0.4s ease;
+}
 /*NAVBAR*/
 
 
@@ -115,17 +120,21 @@ header nav a{
 
 #section_first{
     grid-area: s1;
-    background: var(--Assigned-color);
+    background-image: url(../img/hector-j-rivas-1FxMET2U5dU-unsplash.jpg);
+    background-size: cover;
+    filter:saturate(0.7) blur(0.3rem) brightness(1.5);
+
+
 }
 
 #categories{
     grid-area: cg;
-    background: var(--White);
+    background: var(--Gray);
+    flex-wrap: wrap;
 }
 
 #wrapper-index main{
     grid-area: mn;
-    background: var(--Assigned-color);
 }
 
 #wrapper-index footer{
@@ -197,6 +206,8 @@ header nav a{
 /*GRID AREA*/
 
 
+/*Cards*/
+
 #categories{
     display: flex;
     justify-content: space-evenly;
@@ -204,44 +215,105 @@ header nav a{
 }
 
 .card{
-    margin: 10px;
+    margin: 20px 10px;
     width:20rem;
     height: 25rem;
+    overflow: hidden;
+    border-radius: 1rem;
+    transition: .4s ease;
+    position: relative;
+    box-shadow: 0.25rem 0.25rem 0.1rem 0.1rem rgba(0, 0, 0, 0.349);
 }
 
 .card .img{
     height: 70%;
     background: #2430AB;
+    border-radius: 1rem 1rem 0rem 0rem;
+    transition: .4s ease;
+
 }
 
 .card .text{
-    background: aqua;
+    background: var(--White);
     height: 30%;
     padding: 10px;
-}
+    border-radius: 0rem 0rem 1rem 1rem;
+    transition: .4s all ease;
+    position: absolute;
+    bottom: 0;
 
-.card .extra-text{
-    color: rgba(0, 0, 0, 0);
 }
-
-.card:hover .extra-text{
-    color: rgba(0, 0, 0, 1);
-    transition: 0.3s ease;
-}
-
 
 .card h3{
     margin: 0;
 }
 
 .card:hover .img{
-    height: 30%;
-    background: #2430AB;
-    transition: 0.6s cubic-bezier(0.075, 0.82, 0.165, 1);
+    filter: brightness(0.5);
 }
 
 .card:hover .text{
-    background: aqua;
     height: 70%;
-    transition: 0.6s cubic-bezier(0.075, 0.82, 0.165, 1);
+
+    transition: 0.4s all ease;
+}
+
+.card:hover{
+    scale: 1.03;
+}
+
+
+#high-end{
+    background-image: url(../img/pexels-fox-58267-15685975.jpg);
+    background-size:cover;
+}
+
+#mid-range{
+    background-image: url(../img/O-uXihuR8cbsDHHGmLGVzHFOwUsEIcF0Gh2dbE-XA5q6T-b3srzEsV9uieN2GyBEl1gLOM4Pmgn2796TNn4lW9vxxgxuue9yZb3RggrzZSjZuL9q1jUy-AcrCsFXqKaiRcHEu9_BiEkbKTD6srW0wz2fk007dyxkJ-OcvMxS6Yg.jpg);
+    background-size: cover;
+}
+
+#budget{
+    background-image: url(../img/potato.jpg);
+    background-size: cover;
+}
+
+/*Cards*/
+
+#wrapper-index main{
+    padding: 7vh;
+    column-gap: 3rem;
+    row-gap: 6rem;
+    grid-template-rows: 40% 40%;
+    grid-template-columns: 28vw 28vw;
+    align-content: center;
+    justify-content: center;
+    display: grid;
+    grid-template-areas:
+    'ma ms1'
+    'ma ms2'
+}
+
+#wrapper-index main aside{
+    grid-area: ma;
+    background-image: url(../img/pexels-ron-lach-7859354\ \(1\).jpg);
+    background-size: cover;
+}
+
+#wrapper-index main section:nth-of-type(1){
+    grid-area: ms1;
+    background: yellow;
+}
+
+#wrapper-index main section:nth-of-type(2){
+    grid-area: ms2;
+    background: green;
+}
+
+/*Cards*/
+
+/*index main*/
+
+#wrapper-index main{
+    background: var(--Nav-color);
 }
